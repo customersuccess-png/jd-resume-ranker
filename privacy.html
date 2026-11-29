@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – JD Resume Ranker</title>
+  <style>
+    body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; color: #1c1917; }
+    h1 { margin-bottom: 4px; } h2 { margin-top: 28px; font-size: 19px; }
+    .muted { color: #78716c; } li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy – JD Resume Ranker</h1>
+  <p class="muted">Last updated: 29 November 2026</p>
+
+  <p>JD Resume Ranker is a Chrome extension that compares your resume versions with a job description, helps you tailor a resume, fills job application forms, and tracks your applications. This policy explains what data it handles and where that data goes.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>The developer runs <b>no servers</b> and receives <b>none</b> of your data.</li>
+    <li>Your data is stored <b>locally in your browser</b>.</li>
+    <li>When you choose to analyse a job, tailor a resume, autofill a form or get recommendations, the relevant data is sent to <b>Google's Gemini API using your own API key</b>.</li>
+    <li>There are no ads, no analytics inside the extension, and no sale or sharing of data.</li>
+  </ul>
+
+  <h2>Data stored in your browser</h2>
+  <p>Using Chrome's extension storage on your device, the extension stores:</p>
+  <ul>
+    <li>Your Gemini API key and chosen model.</li>
+    <li>Resume versions you add (PDF file and extracted text), and their labels.</li>
+    <li>Your application profile (for example name, email, phone, links, location, experience, notice period and salary fields, if you choose to fill them).</li>
+    <li>Extra facts, "what you're looking for" notes, and experience-bank entries you write.</li>
+    <li>Saved analyses of jobs you scan (job URL, title, company, extracted requirements and keywords, match results, tailoring suggestions), so results don't change or cost another API call when you return to a job.</li>
+    <li>Applications you mark as applied, or that the extension detects after you submit a form it filled (job, date, resume used, score, status).</li>
+  </ul>
+  <p>Chrome extension storage isn't synced to your Google account by this extension. Other extensions can't read this data.</p>
+
+  <h2>When the extension reads web pages</h2>
+  <p>The extension reads the content of a web page <b>only when you click its icon</b> on that page (or press Rescan or Fill in its panel). It does not read pages in the background and does not record your browsing history. If you grant the optional "embedded frames" permission in Settings, it can also read job descriptions shown in embedded frames on pages you scan. After you use "Fill this form", it watches that page for your submit, to record the application. It does not submit forms for you.</p>
+
+  <h2>Data sent to Google's Gemini API</h2>
+  <p>To provide its features, the extension sends data directly from your browser to Google's Gemini API (generativelanguage.googleapis.com), authenticated with your own API key:</p>
+  <ul>
+    <li><b>Job analysis:</b> the text of the page you scanned, your resume text, extra facts and experience bank, and "what you're looking for".</li>
+    <li><b>Adding a PDF resume:</b> the PDF, once, to extract its text.</li>
+    <li><b>Tailored resume and edit suggestions:</b> the job requirements, your resume versions, extra facts and experience bank, and your contact details.</li>
+    <li><b>Autofill:</b> the form's field labels and options, your profile, the chosen resume, and the job description if you scanned one.</li>
+    <li><b>Recommendations:</b> statistics computed from your application history, resume version names, experience bank and notes.</li>
+  </ul>
+  <p>Google processes this data under its own terms and privacy policy. On Gemini's free tier, Google may use submitted content to improve its products. If you don't want that, use a paid Gemini API key. See <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Additional Terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't collect, receive or store your data on any server.</li>
+    <li>We don't sell, rent or share your data with anyone.</li>
+    <li>We don't use your data for advertising, creditworthiness or lending purposes.</li>
+    <li>We don't use your data for any purpose unrelated to the extension's features described above.</li>
+  </ul>
+
+  <h2>Your control</h2>
+  <ul>
+    <li>Settings → Privacy &amp; data lets you export your data, clear saved job analyses, or delete everything.</li>
+    <li>You can delete individual resumes, experience entries and applications at any time.</li>
+    <li>Uninstalling the extension removes its stored data from your browser.</li>
+    <li>You can revoke your Gemini API key at any time at aistudio.google.com.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The extension is meant for job seekers and is not directed at children under 18.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be posted at this address with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests: <b>customersuccess@justninaai.com</b></p>
+</body>
+</html>
